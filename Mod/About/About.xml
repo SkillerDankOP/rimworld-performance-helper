@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Performance Helper</name>
+  <author>SkillerDankOP</author>
+  <packageId>skillerdankop.performancehelper</packageId>
+  <url>https://github.com/SkillerDankOP/rimworld-performance-helper</url>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modVersion>0.1.0</modVersion>
+  <description>Measured performance fixes for RimWorld 1.7. Each one gives the same result as the game would, and each can be switched on and off live in the mod settings.
+
+Faster starts (indexed Harmony TypeByName, Humanoid Alien Races IL scan), shorter autosaves (native deflate, checked before use), no world-map stalls from the location count, and fixes for Mod Settings Framework, Researchable Stat Upgrades and Dual Wield.
+
+An optional recorder writes TPS, frame time, memory and colony size to a CSV for your own measurements.
+
+Load after Harmony.</description>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>skillerdankop.modfixes</li>
+  </loadAfter>
+</ModMetaData>

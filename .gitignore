@@ -1,0 +1,6 @@
+obj/
+bin/
+Mod/*/Assemblies/
+Mod/*/*/Assemblies/
+__pycache__/
+sessions/
