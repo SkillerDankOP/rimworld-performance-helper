@@ -20,8 +20,8 @@ Big colonies and long mod lists slow RimWorld down in a few known places. Perfor
 - Safe to add or remove at any time; saves stay readable without it.
 
 ## More mods by SkillerDankOP
-- [Mod Fixes](https://github.com/SkillerDankOP/rimworld-mod-fixes)
-- [Minds](https://github.com/SkillerDankOP/rimworld-minds)
+- [Mod Fixes](https://steamcommunity.com/sharedfiles/filedetails/?id=3848549353)
+- [Minds](https://steamcommunity.com/sharedfiles/filedetails/?id=3848547369)
 
 ## Source and issues
 [github.com/SkillerDankOP/rimworld-performance-helper](https://github.com/SkillerDankOP/rimworld-performance-helper)
@@ -34,3 +34,6 @@ Big colonies and long mod lists slow RimWorld down in a few known places. Perfor
 - `Mod/`: the mod folder as it ships.
 - `Source/`: the optimizations, the recorder and the profiler.
 - `tools/`: benchmark, recording and analysis scripts for your own measurements, and the CI check.
+
+## Steam Workshop
+[Performance Helper](https://steamcommunity.com/sharedfiles/filedetails/?id=3848549396)
